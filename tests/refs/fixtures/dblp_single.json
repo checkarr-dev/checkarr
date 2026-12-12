@@ -1,0 +1,5 @@
+{"result": {"hits": {"@total": "1", "hit": [{"info": {
+  "authors": {"author": {"@pid": "1", "text": "Ashish Vaswani"}},
+  "title": "Attention is All you Need.", "venue": "NIPS", "year": "2017",
+  "doi": "10.5555/3295222.3295349", "ee": "https://dl.acm.org/doi/10.5555/3295222.3295349",
+  "key": "conf/nips/VaswaniSPUJGKP17", "url": "https://dblp.org/rec/conf/nips/VaswaniSPUJGKP17"}}]}}}

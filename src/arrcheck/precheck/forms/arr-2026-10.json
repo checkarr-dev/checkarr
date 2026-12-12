@@ -1,0 +1,302 @@
+{
+  "version": "arr-2026-10",
+  "kind": "author",
+  "source": {
+    "repo": "openreview/openreview-py",
+    "path": "openreview/stages/arr_content.py",
+    "commit": "53d0eb6c3c1676828649718353ce078a38209e09",
+    "commit_date": "2026-12-11T03:20:22Z"
+  },
+  "items": [
+    {
+      "item_id": "A1",
+      "field": "A1_potential_risks",
+      "parent": null,
+      "question": "Did you discuss any potential ethical, societal or environmental risks of your work?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "risks"
+    },
+    {
+      "item_id": "B",
+      "field": "B_use_or_create_scientific_artifacts",
+      "parent": null,
+      "question": "Did you use or create scientific artifacts? (e.g. code, datasets, models)",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "lookup": false,
+      "cue": "artifacts"
+    },
+    {
+      "item_id": "B1",
+      "field": "B1_cite_creators_of_artifacts",
+      "parent": "B",
+      "question": "If you used existing scientific artifacts (code, data, models), did you cite the original creators?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "cite_creators"
+    },
+    {
+      "item_id": "B2",
+      "field": "B2_discuss_the_license_for_artifacts",
+      "parent": "B",
+      "question": "If you are releasing any artifacts building on prior artifacts or data, did you ensure that the original license and/or the rights of the original creators allow you to do so?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "release_rights"
+    },
+    {
+      "item_id": "B3",
+      "field": "B3_data_contains_personally_identifying_info",
+      "parent": "B",
+      "question": "If you are releasing any artifacts that could contain personally identifiable information (unless it is necessary for the research goals), did you discuss what steps were taken to mitigate this?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "pii_release"
+    },
+    {
+      "item_id": "B4",
+      "field": "B4_data_contains_offensive_content",
+      "parent": "B",
+      "question": "If you are releasing any artifacts that could contain objectionable content (e.g. offensive text, deepfakes, propaganda, unless it is necessary for the research goals), did you discuss what steps were taken to mitigate this?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "offensive_release"
+    },
+    {
+      "item_id": "B5",
+      "field": "B5_documentation_of_artifacts",
+      "parent": "B",
+      "question": "Did you provide documentation of the artifacts, e.g., coverage of domains, languages, and linguistic phenomena, demographic groups represented, etc.?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "documentation"
+    },
+    {
+      "item_id": "B6",
+      "field": "B6_statistics_for_data",
+      "parent": "B",
+      "question": "Did you report relevant statistics like the number of examples, details of train/test/dev splits, etc. for the data that you used/created?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "data_statistics"
+    },
+    {
+      "item_id": "C",
+      "field": "C_computational_experiments",
+      "parent": null,
+      "question": "Is the main goal of this work to present results of computational experiments?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "lookup": false,
+      "cue": "experiments_main_goal"
+    },
+    {
+      "item_id": "C1",
+      "field": "C1_model_size_and_budget",
+      "parent": "C",
+      "question": "Did you report the number of parameters in the models used, the total computational budget (e.g., GPU hours), and computing infrastructure used?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "compute_budget"
+    },
+    {
+      "item_id": "C2",
+      "field": "C2_experimental_setup_and_hyperparameters",
+      "parent": "C",
+      "question": "Did you discuss the experimental setup, e.g. hyperparameter search, best-found hyperparameter values, number and selection of in-context examples?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "experimental_setup"
+    },
+    {
+      "item_id": "C3",
+      "field": "C3_descriptive_statistics",
+      "parent": "C",
+      "question": "Did you report descriptive statistics about your results (e.g., error bars around results, summary statistics from sets of experiments), and is it transparent whether you are reporting the max, mean, etc. or just a single run?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "result_statistics"
+    },
+    {
+      "item_id": "C4",
+      "field": "C4_parameters_for_packages",
+      "parent": "C",
+      "question": "If you used existing packages (e.g., for preprocessing, for normalization, or for evaluation, such as NLTK, ROUGE, LM Evaluation Harness etc.), did you report the implementation, model, and parameter settings used?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "packages"
+    },
+    {
+      "item_id": "D",
+      "field": "D_human_subjects_including_annotators",
+      "parent": null,
+      "question": "Did you use human annotators (e.g., crowdworkers) or research with human participants?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "lookup": false,
+      "cue": "participants"
+    },
+    {
+      "item_id": "D1",
+      "field": "D1_instructions_given_to_participants",
+      "parent": "D",
+      "question": "Did you report the full text of instructions given to participants, including e.g., screenshots, disclaimers of any risks to participants or annotators, etc.?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "instructions"
+    },
+    {
+      "item_id": "D2",
+      "field": "D2_recruitment_and_payment",
+      "parent": "D",
+      "question": "Did you report information about how you recruited (e.g., crowdsourcing platform, students), collected consent from, and paid the participants? If applicable, did you discuss if the payment was adequate and participation free of coercion? (except the case where all annotations were provided by the authors of the submission)",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "recruitment_payment"
+    },
+    {
+      "item_id": "D3",
+      "field": "D3_data_consent",
+      "parent": "D",
+      "question": "Did you discuss whether and how consent was obtained from people whose data you're using/curating? (except the case where all annotations were provided by the authors of the submission)",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "consent"
+    },
+    {
+      "item_id": "D4",
+      "field": "D4_ethics_review_board_approval",
+      "parent": "D",
+      "question": "Was the data collection protocol approved (or determined exempt) by an ethics review board in the relevant institutional framework?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "ethics_board_approval"
+    },
+    {
+      "item_id": "D5",
+      "field": "D5_annotator_population",
+      "parent": "D",
+      "question": "Did you report the relevant demographic and geographic characteristics of the annotator population that is the source of the data? (except the case where all annotations were provided by the authors of the submission)",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "annotator_population"
+    },
+    {
+      "item_id": "E",
+      "field": "E_substantive_ai_assistance_in_research_or_writing",
+      "parent": null,
+      "question": "Did you use AI assistants (e.g., ChatGPT, Copilot) in your research (except as a research object), coding (beyond IDE autocomplete), or writing (beyond grammar or spell-checking)?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "lookup": false,
+      "cue": "substantive_ai_assistance"
+    },
+    {
+      "item_id": "E1",
+      "field": "E1_information_about_substantive_ai_assistance",
+      "parent": "E",
+      "question": "If you used any AI assistants for any substantive assistance in writing (beyond grammar or spell-checking), coding (beyond IDE autocomplete), or literature search, did you include information about your use? This question does NOT apply to LLMs used as research objects.",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "ai_assistance_details"
+    }
+  ]
+}

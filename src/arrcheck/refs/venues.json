@@ -1,0 +1,273 @@
+{
+  "version": "1",
+  "venues": [
+    {
+      "canonical": "Findings-EMNLP",
+      "patterns": [
+        "findings.*\\bemnlp\\b",
+        "\\bemnlp\\b.*\\bfindings\\b"
+      ]
+    },
+    {
+      "canonical": "Findings-NAACL",
+      "patterns": [
+        "findings.*\\bnaacl\\b",
+        "\\bnaacl\\b.*\\bfindings\\b",
+        "findings.*nations of the americas chapter of the association for computational linguistics"
+      ]
+    },
+    {
+      "canonical": "Findings-EACL",
+      "patterns": [
+        "findings.*\\beacl\\b",
+        "\\beacl\\b.*\\bfindings\\b"
+      ]
+    },
+    {
+      "canonical": "Findings-AACL",
+      "patterns": [
+        "findings.*\\baacl\\b",
+        "\\baacl\\b.*\\bfindings\\b"
+      ]
+    },
+    {
+      "canonical": "Findings-ACL",
+      "patterns": [
+        "findings of (the )?acl\\b",
+        "findings of the association for computational linguistics:? *acl\\b",
+        "\\bacl\\b.*\\bfindings\\b"
+      ]
+    },
+    {
+      "canonical": "TACL",
+      "patterns": [
+        "transactions of the association for computational linguistics",
+        "\\btacl\\b",
+        "trans\\.? assoc\\.? comput\\.? linguistics"
+      ]
+    },
+    {
+      "canonical": "CL",
+      "patterns": [
+        "^(the )?computational linguistics$",
+        "^comput\\.? linguistics$"
+      ]
+    },
+    {
+      "canonical": "SemEval",
+      "patterns": [
+        "\\bsemeval\\b",
+        "workshop on semantic evaluation"
+      ]
+    },
+    {
+      "canonical": "WMT",
+      "patterns": [
+        "\\bwmt\\b",
+        "conference on machine translation"
+      ]
+    },
+    {
+      "canonical": "CoNLL",
+      "patterns": [
+        "\\bconll\\b",
+        "conference on (computational )?natural language learning"
+      ]
+    },
+    {
+      "canonical": "LREC-COLING",
+      "also": [
+        "LREC",
+        "COLING"
+      ],
+      "patterns": [
+        "\\blrec\\W{0,3}coling\\b",
+        "\\bcoling\\W{0,3}lrec\\b",
+        "computational linguistics, language resources and evaluation"
+      ]
+    },
+    {
+      "canonical": "COLING-ACL",
+      "also": [
+        "COLING",
+        "ACL"
+      ],
+      "patterns": [
+        "\\bcoling\\W{0,3}acl\\b",
+        "\\bacl\\W{0,3}coling\\b"
+      ]
+    },
+    {
+      "canonical": "ACL",
+      "patterns": [
+        "annual meeting of the association for computational linguistics",
+        "\\bacl\\b"
+      ]
+    },
+    {
+      "canonical": "EMNLP",
+      "patterns": [
+        "empirical methods in natural language processing",
+        "\\bemnlp\\b"
+      ]
+    },
+    {
+      "canonical": "NAACL",
+      "patterns": [
+        "north american chapter of the association for computational linguistics",
+        "nations of the americas chapter of the association for computational linguistics",
+        "\\bnaacl\\b"
+      ]
+    },
+    {
+      "canonical": "EACL",
+      "patterns": [
+        "european chapter of the association for computational linguistics",
+        "\\beacl\\b"
+      ]
+    },
+    {
+      "canonical": "AACL",
+      "patterns": [
+        "asia-pacific chapter of the association for computational linguistics",
+        "\\baacl\\b"
+      ]
+    },
+    {
+      "canonical": "COLING",
+      "patterns": [
+        "international conference on computational linguistics",
+        "\\bcoling\\b"
+      ]
+    },
+    {
+      "canonical": "LREC",
+      "patterns": [
+        "language resources and evaluation conference",
+        "international conference on language resources and evaluation",
+        "\\blrec\\b"
+      ]
+    },
+    {
+      "canonical": "NeurIPS",
+      "patterns": [
+        "neural information processing systems",
+        "\\bneurips\\b",
+        "\\bnips\\b"
+      ]
+    },
+    {
+      "canonical": "ICML",
+      "patterns": [
+        "international conference on machine learning",
+        "\\bicml\\b"
+      ]
+    },
+    {
+      "canonical": "ICLR",
+      "patterns": [
+        "international conference on learning representations",
+        "\\biclr\\b"
+      ]
+    },
+    {
+      "canonical": "COLM",
+      "patterns": [
+        "conference on language modeling",
+        "\\bcolm\\b"
+      ]
+    },
+    {
+      "canonical": "AAAI",
+      "patterns": [
+        "\\baaai\\b"
+      ]
+    },
+    {
+      "canonical": "IJCAI",
+      "patterns": [
+        "international joint conference on artificial intelligence",
+        "\\bijcai\\b"
+      ]
+    },
+    {
+      "canonical": "JMLR",
+      "patterns": [
+        "journal of machine learning research",
+        "j\\.? mach\\.? learn\\.? res",
+        "\\bjmlr\\b"
+      ]
+    },
+    {
+      "canonical": "TMLR",
+      "patterns": [
+        "transactions on machine learning research",
+        "\\btmlr\\b"
+      ]
+    },
+    {
+      "canonical": "CVPR",
+      "patterns": [
+        "computer vision and pattern recognition",
+        "\\bcvpr\\b"
+      ]
+    },
+    {
+      "canonical": "ICCV",
+      "patterns": [
+        "international conference on computer vision",
+        "\\biccv\\b"
+      ]
+    },
+    {
+      "canonical": "ECCV",
+      "patterns": [
+        "european conference on computer vision",
+        "\\beccv\\b"
+      ]
+    },
+    {
+      "canonical": "SIGIR",
+      "patterns": [
+        "research and development in information retrieval",
+        "\\bsigir\\b"
+      ]
+    },
+    {
+      "canonical": "KDD",
+      "patterns": [
+        "knowledge discovery and data mining",
+        "\\bkdd\\b"
+      ]
+    },
+    {
+      "canonical": "WWW",
+      "patterns": [
+        "the web conference",
+        "world wide web conference",
+        "\\bwww\\b"
+      ]
+    },
+    {
+      "canonical": "CIKM",
+      "patterns": [
+        "information and knowledge management",
+        "\\bcikm\\b"
+      ]
+    },
+    {
+      "canonical": "WSDM",
+      "patterns": [
+        "web search and data mining",
+        "\\bwsdm\\b"
+      ]
+    },
+    {
+      "canonical": "arXiv",
+      "patterns": [
+        "\\barxiv\\b",
+        "\\bcorr\\b"
+      ]
+    }
+  ]
+}

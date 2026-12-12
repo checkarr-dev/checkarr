@@ -1,0 +1,138 @@
+{
+  "every_submission": {
+    "guidance": "Every submission answers the A questions: limitations and potential risks."
+  },
+  "limitations": {
+    "guidance": "Describe the limitations of the work: strong assumptions, how robust the results are to them, and the scope of the claims (datasets, languages, runs).",
+    "keywords": ["\\blimitations?\\b", "\\bshortcomings?\\b", "\\bis limited to\\b", "\\bare limited to\\b", "\\bwe (only|did not|do not) (evaluate|test|consider)"],
+    "titles": ["limitation"],
+    "query": "limitations limited only assumptions scope future work restricted"
+  },
+  "risks": {
+    "guidance": "Discuss potential risks: misuse, harmful effects, environmental impact, fairness, privacy and security, and which stakeholders could be harmed.",
+    "keywords": ["\\bmisuse\\b", "\\bmalicious\\b", "\\bdual[- ]use\\b", "\\bpotential (risks?|harms?)\\b", "\\bharmful\\b", "\\bsocietal impact", "\\bbroader impact", "\\bdisinformation\\b", "\\bsurveillance\\b"],
+    "titles": ["ethic", "broader impact", "societal impact", "risks?"],
+    "query": "risks harm misuse malicious societal impact ethical fairness privacy bias"
+  },
+  "artifacts": {
+    "guidance": "Scientific artifacts include code, data and models; most NLP papers use or create some."
+  },
+  "cite_creators": {
+    "guidance": "Cite the original creators of every artifact you used (for composite benchmarks, all creators), state the version and give a URL where possible."
+  },
+  "license": {
+    "guidance": "State the license or terms of use (e.g., CC-BY 4.0) of each artifact you use or release, including the terms of service of any scraped source.",
+    "keywords": ["\\blicen[cs]e[ds]?\\b", "\\bCC[- ]BY", "\\bcreative commons\\b", "\\bMIT\\b", "\\bApache\\b", "\\bGPL\\b", "\\bterms of (use|service)\\b", "\\bcopyright\\b", "\\bpublic domain\\b"],
+    "titles": ["licen[cs]e"],
+    "query": "license licensed cc by mit apache terms use copyright distribution"
+  },
+  "release_rights": {
+    "guidance": "If you release artifacts built on prior artifacts or data, say that the original licenses or terms of use allow it (e.g., derivatives of a non-commercial dataset stay non-commercial).",
+    "keywords": ["\\blicen[cs]e[ds]?\\b", "\\bCC[- ]BY", "\\bcreative commons\\b", "\\bterms of (use|service)\\b", "\\bcopyright\\b", "\\bredistribut", "\\bderivative works?\\b", "\\bnon-?commercial\\b"],
+    "titles": ["licen[cs]e", "(data|model|code) release"],
+    "query": "license licensed cc by terms use redistribution derivative release original creators permission copyright"
+  },
+  "intended_use": {
+    "guidance": "Say whether your use of existing artifacts matches their intended use, and specify the intended use of artifacts you create."
+  },
+  "pii_offensive": {
+    "guidance": "Explain how you checked the data for personal identifiers or offensive content and how you anonymized or protected it."
+  },
+  "pii_release": {
+    "guidance": "If released artifacts could contain personally identifiable information, describe how you removed, anonymized or otherwise protected it.",
+    "keywords": ["\\bpersonally identif", "\\bPII\\b", "\\bpersonal (data|information|details)\\b", "\\banonymi[sz]ation\\b", "\\bde-?identif", "\\bpseudonymi[sz]", "\\bredact", "\\b(user ?names|names|e-?mails?|phone numbers|addresses)\\b[^.]{0,40}\\b(removed|replaced|masked|redacted)\\b"],
+    "titles": ["privacy", "personally identifiable", "data protection"],
+    "query": "personally identifiable information pii privacy anonymized anonymization removed redacted personal data names"
+  },
+  "offensive_release": {
+    "guidance": "If released artifacts could contain objectionable content (e.g., offensive text, deepfakes, propaganda), describe the steps you took to filter, flag or otherwise mitigate it.",
+    "keywords": ["\\boffensive\\b", "\\btoxic(ity)?\\b", "\\bhate(ful)? speech\\b", "\\bobjectionable\\b", "\\bprofanit(y|ies)\\b", "\\bharmful content\\b", "\\bdeepfakes?\\b", "\\bpropaganda\\b", "\\bcontent (filter|moderation)"],
+    "titles": ["offensive", "toxic", "content warning"],
+    "query": "offensive toxic hate speech objectionable content filtering filtered profanity harmful deepfakes propaganda"
+  },
+  "documentation": {
+    "guidance": "Document the artifacts: language, domain, coverage and the demographic groups represented."
+  },
+  "data_statistics": {
+    "guidance": "Report the number of examples and the train/validation/test splits for every dataset you use or create, even common benchmarks.",
+    "keywords": ["\\b(train(ing)?|dev(elopment)?|validation|test)\\s+(sets?|splits?|portions?)\\b", "\\btrain/(dev|val|validation)?/?test\\b", "\\b\\d[\\d,.]*\\s*[kK]?\\s+(examples|instances|samples|sentences|documents|pairs|questions|utterances|dialogues|problems|prompts|queries|conversations|images|items|texts|posts|articles)\\b", "\\bdataset statistics\\b"],
+    "titles": ["dataset statistics", "data statistics", "^datasets?$", "^data$"],
+    "query": "train dev validation test split examples instances statistics dataset size"
+  },
+  "experiments": {
+    "guidance": "Computational experiments include training, fine-tuning and evaluating models."
+  },
+  "experiments_main_goal": {
+    "guidance": "Answer Yes when the main goal of the paper is to present results of computational experiments, such as training, fine-tuning or evaluating models; a survey or a position paper, for example, answers No."
+  },
+  "compute_budget": {
+    "guidance": "Report the number of parameters of the models used, the total compute budget (e.g., GPU hours) and the hardware.",
+    "keywords": ["\\b(A100|H100|H200|V100|A6000|A40|L40S?|RTX\\s?\\d+|TPUs?(v\\d)?)\\b", "\\bGPUs?\\b", "\\bGPU[- ]hours?\\b", "\\b\\d[\\d.,]*\\s*(B|M|billion|million)\\s+parameters\\b", "\\bparameters\\b"],
+    "titles": ["compute", "computational", "infrastructure", "hardware"],
+    "query": "gpu gpus hours parameters compute a100 h100 billion training time hardware"
+  },
+  "experimental_setup": {
+    "guidance": "Describe the experimental setup: model selection, preprocessing, the hyperparameter search and the best-found values (learning rate, batch size, etc.).",
+    "keywords": ["\\blearning rates?\\b", "\\bbatch sizes?\\b", "\\bepochs?\\b", "\\bhyper-?parameters?\\b", "\\boptimi[sz]er\\b", "\\bAdamW?\\b", "\\bwarm-?up\\b", "\\bearly stopping\\b", "\\bgrid search\\b", "\\btemperature\\b", "\\bweight decay\\b"],
+    "titles": ["hyper-?parameter", "experimental setup", "implementation details", "training details", "setup", "experiment(al)? settings?"],
+    "query": "learning rate batch size epochs hyperparameters optimizer adam warmup temperature search"
+  },
+  "result_statistics": {
+    "guidance": "Report descriptive statistics (error bars, standard deviations, confidence intervals) and say whether a number is from one run, a mean or a max.",
+    "keywords": ["\\bstandard (deviation|error)s?\\b", "\\bstd\\b", "\u00b1", "\\berror bars?\\b", "\\bconfidence intervals?\\b", "\\brandom seeds?\\b", "\\bseeds\\b", "\\bstatistically significant", "\\bsignificance test", "\\bsingle run\\b", "\\bbootstrap", "\\bp\\s*[<\u2264]\\s*0?\\.\\d", "\\b(mean|average|averaged)\\b[^.]{0,40}\\b(runs|seeds|trials)\\b", "\\b\\d+ (independent |random )?(runs|trials)\\b"],
+    "titles": ["significance", "statistical"],
+    "query": "standard deviation mean average runs seeds confidence interval significance error bars"
+  },
+  "packages": {
+    "guidance": "For existing packages (e.g., NLTK, spaCy, ROUGE), report the implementation, version and parameter settings used.",
+    "keywords": ["\\bNLTK\\b", "\\bspaCy\\b", "\\bROUGE\\b", "\\bsacreBLEU\\b", "\\bBERTScore\\b", "\\bscikit-learn\\b", "\\bHugging ?Face\\b", "\\bPyTorch\\b", "\\bvLLM\\b", "\\btransformers library\\b", "\\bversion \\d", "\\bv\\d+\\.\\d+"],
+    "titles": ["implementation", "software"],
+    "query": "implementation library package version nltk spacy rouge huggingface pytorch toolkit"
+  },
+  "participants": {
+    "guidance": "Human research includes annotators, crowdworkers and participants in user studies or human evaluations.",
+    "keywords": ["\\bannotators?\\b", "\\bcrowd-?workers?\\b", "\\bcrowd-?sourc", "\\bhuman (participants|subjects|evaluators|judges|raters|annotation)\\b", "\\braters\\b", "\\bMechanical Turk\\b", "\\bMTurk\\b", "\\bProlific\\b", "\\buser stud(y|ies)\\b"]
+  },
+  "instructions": {
+    "guidance": "Report the full instructions given to participants, with screenshots and any risk disclaimers, ideally in an appendix.",
+    "keywords": ["\\bannotation (guidelines|instructions|interface|protocol|procedure)\\b", "\\b(guidelines|instructions) (given|provided|shown) to\\b", "\\b(annotators|raters|participants|evaluators|judges|workers)\\b[^.]{0,40}\\b(instructed|asked)\\b", "\\basked\\b[^.]{0,60}\\bto (rate|evaluate|judge|annotate|label|review|assess|score|choose|select)\\b", "\\bscreenshots?\\b", "\\bdisclaimer\\b"],
+    "titles": ["annotation guidelines", "instructions", "annotation interface"],
+    "query": "instructions guidelines annotators participants screenshot interface disclaimer"
+  },
+  "recruitment_payment": {
+    "guidance": "Say how participants were recruited (platform, students) and paid, and why the pay is adequate for their location.",
+    "keywords": ["\\bpaid\\b", "\\bcompensat(ion|ed)\\b", "\\bper hour\\b", "\\bhourly\\b", "\\bwages?\\b", "\\bProlific\\b", "\\bMTurk\\b", "\\bMechanical Turk\\b", "\\b(recruited|recruitment|we recruit)\\b", "\\$\\s?\\d[\\d.,]*\\s*(/|per\\s+)(hour|hr|h)\\b"],
+    "titles": ["recruit", "compensation"],
+    "query": "paid compensation per hour wage recruited prolific mturk payment"
+  },
+  "consent": {
+    "guidance": "Discuss whether and how consent was obtained from the people whose data you use or collect.",
+    "keywords": ["\\bconsent", "\\bagreed to participate\\b", "\\bopt(ed)?[- ]out\\b", "\\bpermission\\b", "\\bvoluntar"],
+    "titles": ["consent"],
+    "query": "consent informed agreed participate data use"
+  },
+  "ethics_board": {
+    "guidance": "State whether an ethics review board (e.g., an IRB) approved the protocol or found it exempt, without breaking anonymity."
+  },
+  "ethics_board_approval": {
+    "guidance": "State whether an ethics review board (e.g., an IRB) in your institutional framework approved the data collection protocol or found it exempt, without breaking anonymity.",
+    "keywords": ["\\bIRB\\b", "\\binstitutional review boards?\\b", "\\bethics (review )?(boards?|committees?|commissions?)\\b", "\\bethic(s|al) (approval|clearance)\\b", "\\bexempt(ed|ion)?\\b[^.]{0,60}\\b(review|ethic\\w*|IRB|board)\\b|\\b(review|ethic\\w*|IRB|board)\\b[^.]{0,60}\\bexempt(ed|ion)?\\b"],
+    "titles": ["ethics (review|approval)", "\\bIRB\\b"],
+    "query": "irb institutional review board ethics committee approval approved exempt protocol"
+  },
+  "annotator_population": {
+    "guidance": "Report the basic demographic and geographic characteristics of the annotators or participants.",
+    "keywords": ["\\bdemographics?\\b", "\\bnative speakers?\\b", "\\bgender\\b", "\\bnationalit(y|ies)\\b", "\\bcountr(y|ies) of residence\\b", "\\bgeographic", "\\baged? between\\b"],
+    "titles": ["demographic"],
+    "query": "demographic native speakers gender age nationality country annotators background"
+  },
+  "ai_assistance": {
+    "guidance": "AI assistants include tools such as ChatGPT or Copilot used for research, coding or writing."
+  },
+  "substantive_ai_assistance": {
+    "guidance": "Count only substantive use of AI assistants (e.g., ChatGPT, Copilot): in research other than as the object of study, in coding beyond IDE autocomplete, or in writing beyond grammar or spell-checking."
+  },
+  "ai_assistance_details": {
+    "guidance": "If you used AI assistants, describe how you used them."
+  }
+}

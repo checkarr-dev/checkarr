@@ -1,0 +1,11 @@
+{"status": "ok", "message-type": "work", "message": {
+  "DOI": "10.18653/V1/N19-1423",
+  "title": ["BERT: Pre-training of Deep Bidirectional Transformers for <i>Language</i> Understanding"],
+  "author": [{"given": "Jacob", "family": "Devlin", "sequence": "first"},
+             {"given": "Ming-Wei", "family": "Chang", "sequence": "additional"},
+             {"name": "Google AI Language", "sequence": "additional"}],
+  "published-online": {"date-parts": [[2019, 6]]},
+  "issued": {"date-parts": [[2018]]},
+  "container-title": ["Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics"],
+  "URL": "http://dx.doi.org/10.18653/v1/n19-1423"
+}}

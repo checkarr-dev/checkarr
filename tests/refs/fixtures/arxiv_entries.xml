@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>ArXiv Query</title>
+  <entry>
+    <id>http://arxiv.org/abs/2303.08774v2</id>
+    <published>2023-03-15T17:15:04Z</published>
+    <title>GPT-4 Technical
+      Report</title>
+    <author><name>OpenAI</name></author>
+    <arxiv:doi>10.1000/gpt4</arxiv:doi>
+    <link href="http://arxiv.org/abs/2303.08774v2" rel="alternate" type="text/html"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.04805v1</id>
+    <published>2018-10-11T00:50:01Z</published>
+    <title>BERT: Pre-training of Deep Bidirectional Transformers</title>
+    <author><name>Jacob Devlin</name></author>
+    <author><name>Ming-Wei Chang</name></author>
+    <arxiv:journal_ref>Proceedings of NAACL-HLT 2019, pages 4171-4186</arxiv:journal_ref>
+  </entry>
+</feed>

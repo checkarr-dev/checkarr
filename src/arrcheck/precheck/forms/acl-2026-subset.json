@@ -1,0 +1,231 @@
+{
+  "version": "acl-2026-subset",
+  "kind": "author",
+  "source": null,
+  "items": [
+    {
+      "item_id": "A",
+      "field": null,
+      "parent": null,
+      "question": "Questions mandatory for all submissions.",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "every_submission"
+    },
+    {
+      "item_id": "A1",
+      "field": null,
+      "parent": "A",
+      "question": "Did you describe the limitations of your work?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "limitations"
+    },
+    {
+      "item_id": "A2",
+      "field": null,
+      "parent": "A",
+      "question": "Did you discuss any potential risks of your work?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "risks"
+    },
+    {
+      "item_id": "B",
+      "field": null,
+      "parent": null,
+      "question": "Did you use or create scientific artifacts? (e.g. code, datasets, models)",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "artifacts"
+    },
+    {
+      "item_id": "B4",
+      "field": null,
+      "parent": "B",
+      "question": "Did you discuss the steps taken to check whether the data that was collected/used contains any information that names or uniquely identifies individual people or offensive content, and the steps taken to protect/anonymize it?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "pii_offensive"
+    },
+    {
+      "item_id": "B6",
+      "field": null,
+      "parent": "B",
+      "question": "Did you report relevant statistics like the number of examples, details of train/test/dev splits, etc. for the data that you used/created?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "data_statistics"
+    },
+    {
+      "item_id": "C",
+      "field": null,
+      "parent": null,
+      "question": "Did you run computational experiments?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "experiments"
+    },
+    {
+      "item_id": "C2",
+      "field": null,
+      "parent": "C",
+      "question": "Did you discuss the experimental setup, including hyperparameter search and best-found hyperparameter values?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "experimental_setup"
+    },
+    {
+      "item_id": "C3",
+      "field": null,
+      "parent": "C",
+      "question": "Did you report descriptive statistics about your results (e.g., error bars around results, summary statistics from sets of experiments), and is it transparent whether you are reporting the max, mean, etc. or just a single run?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "result_statistics"
+    },
+    {
+      "item_id": "D",
+      "field": null,
+      "parent": null,
+      "question": "Did you use human annotators (e.g., crowdworkers) or research with human subjects?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "participants"
+    },
+    {
+      "item_id": "D1",
+      "field": null,
+      "parent": "D",
+      "question": "Did you report the full text of instructions given to participants, including e.g., screenshots, disclaimers of any risks to participants or annotators, etc.?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "instructions"
+    },
+    {
+      "item_id": "D2",
+      "field": null,
+      "parent": "D",
+      "question": "Did you report information about how you recruited (e.g., crowdsourcing platform, students) and paid participants, and discuss if such payment is adequate given the participants’ demographic (e.g., country of residence)?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "recruitment_payment"
+    },
+    {
+      "item_id": "D3",
+      "field": null,
+      "parent": "D",
+      "question": "Did you discuss whether and how consent was obtained from people whose data you’re using/curating (e.g., did your instructions explain how the data would be used)?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": true,
+      "cue": "consent"
+    },
+    {
+      "item_id": "D4",
+      "field": null,
+      "parent": "D",
+      "question": "Was the data collection protocol approved (or determined exempt) by an ethics review board?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "ethics_board"
+    },
+    {
+      "item_id": "E",
+      "field": null,
+      "parent": null,
+      "question": "Did you use AI assistants (e.g., ChatGPT, Copilot) in your research, coding, or writing?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "ai_assistance"
+    },
+    {
+      "item_id": "E1",
+      "field": null,
+      "parent": "E",
+      "question": "If you used AI assistants, did you include information about their use?",
+      "has_answer": true,
+      "answers": [
+        "Yes",
+        "No",
+        "NA"
+      ],
+      "lookup": false,
+      "cue": "ai_assistance_details"
+    }
+  ]
+}

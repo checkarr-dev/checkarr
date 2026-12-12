@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <id>http://arxiv.org/abs/cs/0601001v2</id>
+    <published>2006-01-01T00:00:00Z</published>
+    <title>An Old-Style Paper</title>
+    <author><name>Ada Lovelace</name></author>
+  </entry>
+</feed>

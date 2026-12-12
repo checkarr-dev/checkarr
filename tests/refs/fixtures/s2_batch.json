@@ -1,0 +1,9 @@
+[
+  {"paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776", "title": "Attention is All you Need",
+   "authors": [{"authorId": "1", "name": "Ashish Vaswani"}, {"authorId": "2", "name": "Noam M. Shazeer"}],
+   "year": 2017, "venue": "Neural Information Processing Systems",
+   "publicationVenue": {"id": "x", "name": "Neural Information Processing Systems"},
+   "externalIds": {"DOI": "10.5555/3295222.3295349", "ArXiv": "1706.03762"},
+   "journal": {"name": "ArXiv"}, "url": "https://www.semanticscholar.org/paper/204e3073"},
+  null
+]

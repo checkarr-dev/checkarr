@@ -1,0 +1,6 @@
+{"status": "ok", "message-type": "work-list", "message": {"items": [
+  {"DOI": "10.48550/arXiv.1706.03762", "title": ["Attention Is All You Need"],
+   "author": [{"given": "Ashish", "family": "Vaswani"}],
+   "issued": {"date-parts": [[2017]]}, "event": {"name": "NeurIPS 2017"}},
+  {"DOI": "10.1000/xyz", "author": [], "published-print": {"date-parts": [[2020, 1, 2]]}}
+]}}

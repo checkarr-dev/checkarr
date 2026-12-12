@@ -1,0 +1,127 @@
+% Review-mode test manuscript for the line-number ruler.
+% Build both PDFs with acl.sty from https://github.com/acl-org/acl-style-files,
+% running pdflatex until the log has no rerun warning:
+%   pdflatex ruler.tex   (ruler.pdf: ruler and margin notes)
+%   pdflatex -jobname=plain '\def\rulerplain{}\input{ruler.tex}'   (same pages, neither)
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\ifdefined\rulerplain
+  \AtBeginDocument{\nolinenumbers}
+  \renewcommand{\marginpar}[1]{}
+\fi
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+
+\title{Keeping Coastal Lighthouses Running on Small Budgets}
+
+\author{First Author \\ Affiliation \\ \texttt{email@domain}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Small coastal lighthouses are run by local groups with little money and few
+volunteers. We describe how twelve such groups plan repairs, share tools and
+record faults over one season. The groups that kept a shared fault log fixed
+problems faster and spent less on emergency visits than the groups that did
+not. We release the fault log template and the interview guide.
+\end{abstract}
+
+\section{Introduction}
+
+Many small lighthouses along the northern coast are no longer run by the
+state. Local groups took them over when the official service closed its
+smaller stations, and these groups now pay for repairs, paint, glass and
+power from donations and small grants. Most of the people who do the work are
+retired and give a few hours each week.
+
+Running a lighthouse on such a budget is hard because faults do not wait for
+money. A cracked lens or a flooded cable room has to be fixed before the next
+storm, and an emergency visit by a contractor can cost more than a whole year
+of planned work.\marginpar{TODO: cite the station report}
+Groups therefore try to find faults early and fix them while they are still
+small and cheap.
+
+In this paper we follow twelve groups over one season and ask how they decide
+what to repair first. We find that the habit of writing every fault into a
+shared log matters more than the size of the budget or the number of
+volunteers.\footnote{All groups agreed to be named in the released data.}
+
+\section{Related Work}
+
+Earlier studies of volunteer heritage sites looked at fund raising and at the
+age of volunteers, but rarely at the daily work of keeping old machines
+running. Work on community museums found that written records help new
+volunteers learn the job, and that groups without such records lose
+knowledge when a long-serving member leaves.
+
+Studies of small harbours describe a similar pattern. Harbours with a simple
+shared notebook for damage reports planned their winter repairs earlier and
+asked for fewer emergency grants than harbours where the harbour master kept
+everything in memory.
+
+\section{Method}
+
+\subsection{Groups and Stations}
+
+We contacted every volunteer group that runs a lighthouse on the northern
+coast and twelve agreed to take part. Their stations range from a single
+tower with a solar panel to a keeper's house with a museum, a shop and a
+small workshop. Budgets range from a few hundred to several thousand euros a
+year.
+
+\begin{figure}[t]
+\centering
+\rule{0.9\columnwidth}{3cm}
+\caption{Faults logged per month by the six groups that kept a shared log.}
+\label{fig:faults}
+\end{figure}
+
+\subsection{Fault Logs}
+
+Six groups already kept a shared fault log at the start of the season, on
+paper or in a shared spreadsheet. We gave the other six groups the same
+template and asked them to use it for the second half of the season. Each
+entry names the part, the date the fault was found, the date it was fixed and
+the cost.\marginpar{TODO: add the template to the appendix}
+
+\subsection{Interviews}
+
+We interviewed two members of every group at the start and at the end of the
+season. The interviews asked how the group decides what to fix first, who
+does the work, and how money is set aside for repairs. Each interview took
+about an hour and was recorded with consent.
+
+\section{Results}
+
+Groups with a shared log fixed faults in a median of nine days, against
+twenty-three days for groups without one. They also made fewer emergency
+calls: two calls in total across the six groups, against eleven calls for the
+other six groups. Figure~\ref{fig:faults} shows that most faults were logged
+in the autumn months, before the first storms.
+
+The six groups that started a log halfway through the season closed most of
+the gap within two months. Their members said that the log made it easier to
+see which small faults were turning into large ones, and easier to explain to
+donors why money was needed.
+
+Budget size alone did not explain the difference. Two of the smallest groups
+kept good logs and fixed faults quickly, while one of the largest groups kept
+no log and made four emergency calls during the season.
+
+\section{Conclusion}
+
+A shared fault log is cheap, easy to start and helps small groups find and fix
+faults before they become expensive. We release the log template and the
+interview guide so that other groups can try them.
+
+\section*{Limitations}
+
+We followed only twelve groups on one coast for one season, so the results
+may not hold for other places or for longer periods. The groups chose to take
+part, and groups that care about records may have been more willing to join.
+
+\end{document}

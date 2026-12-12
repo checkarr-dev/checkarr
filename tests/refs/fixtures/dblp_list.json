@@ -1,0 +1,9 @@
+{"result": {"hits": {"@total": "2", "hit": [
+ {"info": {"authors": {"author": [{"@pid": "2", "text": "Wei Wang 0001"}, {"@pid": "3", "text": "Jane Doe"}]},
+  "title": "Some ACL Paper.", "venue": "ACL (1)", "year": "2020", "ee": "https://aclanthology.org/2020.acl-main.1",
+  "key": "conf/acl/WangD20", "url": "https://dblp.org/rec/conf/acl/WangD20"}},
+ {"info": {"authors": {"author": [{"@pid": "4", "text": "OpenAI"}]},
+  "title": "GPT-4 Technical Report.", "venue": "CoRR", "volume": "abs/2303.08774", "year": "2023",
+  "ee": "https://doi.org/10.48550/arXiv.2303.08774", "key": "journals/corr/abs-2303-08774",
+  "url": "https://dblp.org/rec/journals/corr/abs-2303-08774"}}
+]}}}

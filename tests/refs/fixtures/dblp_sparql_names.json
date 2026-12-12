@@ -1,0 +1,76 @@
+{
+  "head": {
+    "vars": [
+      "a",
+      "n"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/173/5282"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Rex Ying"
+        }
+      },
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/173/5282"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Zhitao Ying"
+        }
+      },
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/192/4727"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Jiaxuan You"
+        }
+      },
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/218/0053"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Dylan Bourgeois"
+        }
+      },
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/53/11277"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Marinka Zitnik"
+        }
+      },
+      {
+        "a": {
+          "type": "uri",
+          "value": "https://dblp.org/pid/l/JureLeskovec"
+        },
+        "n": {
+          "type": "literal",
+          "value": "Jure Leskovec"
+        }
+      }
+    ]
+  },
+  "meta": {
+    "query-time-ms": 21,
+    "result-size-total": 6
+  }
+}

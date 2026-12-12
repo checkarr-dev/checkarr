@@ -1,0 +1,75 @@
+{
+  "version": "arr-reviewer-2026-10",
+  "kind": "reviewer",
+  "source": {
+    "repo": "openreview/openreview-py",
+    "path": "openreview/stages/arr_content.py",
+    "commit": "53d0eb6c3c1676828649718353ce078a38209e09",
+    "commit_date": "2026-12-11T03:20:22Z"
+  },
+  "items": [
+    {
+      "field": "appropriateness",
+      "question": "Is the paper appropriate for *CL? ARR is NOT a general machine learning venue: submissions should make a clear contribution to computational processing of natural language.",
+      "justification_field": "appropriateness_justification",
+      "default": "N/A - this paper makes a contribution to computational processing of natural language.",
+      "order": 1
+    },
+    {
+      "field": "formatting",
+      "question": "Is the paper properly formatted according to the ACL guidelines? (https://acl-org.github.io/ACLPUB/formatting.html)",
+      "justification_field": "formatting_justification",
+      "default": "N/A - this paper is properly formatted.",
+      "order": 3
+    },
+    {
+      "field": "length",
+      "question": "Does the paper have the proper length? Short papers: 4 content pages maximum; Long papers: 8 content pages maximum. Sections on ethical considerations and limitations do not count towards page limit.",
+      "justification_field": "length_justification",
+      "default": "N/A - this paper is within the page limits.",
+      "order": 5
+    },
+    {
+      "field": "anonymity",
+      "question": "Is the paper properly anonymized?",
+      "justification_field": "anonymity_justification",
+      "default": "N/A - this paper is properly anonymized.",
+      "order": 7
+    },
+    {
+      "field": "limitations",
+      "question": "Does the paper have a section entitled \"Limitations\"?",
+      "justification_field": "limitations_justification",
+      "default": "N/A - this paper has the 'Limitations' section.",
+      "order": 9
+    },
+    {
+      "field": "overall_level",
+      "question": "Does the submission seem to be a good-faith submission that merits full review?",
+      "justification_field": "overall_level_justification",
+      "default": "N/A - this seems like a good-faith submission worthy of full review.",
+      "order": 11
+    },
+    {
+      "field": "responsible_checklist",
+      "question": "Have the authors completed the responsible NLP research checklist in good faith?",
+      "justification_field": "potential_violation_justification",
+      "default": "N/A - the authors filled in the responsible NLP checklist appropriately.",
+      "order": 13
+    },
+    {
+      "field": "need_ethics_review",
+      "question": "Should this paper be sent for an in-depth ethics review? We have a small ethics committee that can specially review very challenging papers when it comes to ethical issues. If this seems to be such a paper, then please explain why below, and we will try to ensure that it receives a separate review. Please refer to https://aclrollingreview.org/ethics-flagging-guidelines/",
+      "justification_field": "ethics_review_justification",
+      "default": "N/A - this paper does not need an ethics review.",
+      "order": 15
+    },
+    {
+      "field": "other_issues",
+      "question": "Please let us know if you have any other serious concerns about this submission that should be considered by the chairs, e.g. possible salami slicing concerns (https://aclrollingreview.org/cfp#originality). Markdown formatting and latex formulas can be used.",
+      "justification_field": null,
+      "default": null,
+      "order": 17
+    }
+  ]
+}

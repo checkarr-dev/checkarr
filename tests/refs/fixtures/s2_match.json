@@ -1,0 +1,7 @@
+{"data": [
+  {"paperId": "abc", "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "authors": [{"authorId": "3", "name": "Jacob Devlin"}], "year": 2019, "venue": "",
+   "publicationVenue": null, "externalIds": {"ACL": "N19-1423"},
+   "journal": {"name": "Proceedings of NAACL"}, "url": "https://www.semanticscholar.org/paper/abc",
+   "matchScore": 200.5}
+]}
